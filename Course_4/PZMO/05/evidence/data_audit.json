@@ -1,0 +1,290 @@
+{
+  "verified_at_utc": "2026-12-15T12:05:47.151607+00:00",
+  "source": "pzmo-lab5.zip",
+  "archive_sha256": "617ad8bdf381d6f51d4c25bd8a3f93d90da536092a97614c37f13dab25885363",
+  "scope": "Сверка локальных файлов из исходного архива, без нового обучения моделей и внешних запросов к поставщикам данных. В малом архиве сдачи сырые снимки отсутствуют.",
+  "python": "3.12.13",
+  "packages": {
+    "pandas": "3.0.5",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.0",
+    "Pillow": "12.3.0",
+    "pandas_market_calendars": "5.5.0",
+    "mplfinance": "0.12.10b0",
+    "matplotlib": "3.11.1"
+  },
+  "checked_manifest": "lab4/evidence/data_manifest.json",
+  "matched_sha256_count": 31,
+  "verified_inputs_sha256": {
+    "lab1/data/raw/train-00000-of-00001-04b49ae22f595095.parquet": "709f6dd5b265e9de31357c112ce7673ee3522e364e7e0712c649216f83a4499b",
+    "lab1/data/raw/test-00000-of-00001-3f9f7af4f5914b8e.parquet": "47bc8ce57d5d975628063362827543df9382511e1a6d501896bf3a678a36fc75",
+    "lab1/data/raw/hub_metadata.json": "0686e7ef7ce6dc994d5e4136e7cd9322120eb023a582f23804098cd9a789b07a",
+    "lab1/data/raw/README.md": "e12ca7d0a4a5373f649c15da137cee36e3394eaa5c03bd92f59bc56d001670f6",
+    "lab1/data/processed/embeddings_9aee8eb35ba5.npy": "0bd15fed1f011f95a7c1b89d8d5941efe6afb32072991ac44fa066ec1db018f9",
+    "lab1/data/processed/embedding_model.json": "7803d39d6f29ba94f02b929c81364fa29c73db6c432572ec9a3ffe56ddfccd90",
+    "lab1/data/processed/train.jsonl": "2197210ebc9bbce0a965124f5a1381b6e88b426b61dbf6ce952e81ea3e3a361b",
+    "lab1/data/processed/validation.jsonl": "2f4edd5c9a93d56bc92da2386304d710b24c79fb9f97fbd0f1a120efe9cdfaf4",
+    "lab1/data/processed/test.jsonl": "3e5e75b18a699085c8f923ad55ef2bc2b8a16e7ee153521fa1fe9925e103e182",
+    "lab1/data/processed/validation_compare.jsonl": "a1a546f8eefaf170a492c0615a3fcfa57995ba0a674f66a7518b488a5db0a50a",
+    "lab1/data/processed/test_compare.jsonl": "1ae08a8446fe495ba7b2c96c917ecc486b1f2be850f012ad6b947ca7b7467cf1",
+    "lab1/data/processed/test_holdout.jsonl": "0b5602f9a2fa9d7d1a0d08307e900b7fecc6a774a19384a06777c16a26ca2dd6",
+    "lab2/data/raw/source_manifest.json": "84fc25fde424ae08645b86b1e11de9ed305fa2c684bf04b9568f23a6c676007b",
+    "lab2/data/raw/agilent_news.csv": "a6599bb396e29cf41364e96f9754cce5a65263a45b236e58c849de3579d19e1e",
+    "lab2/data/raw/agilent_ohlcv.csv": "200027527f539e5e424fe8dd36bea6ba615ea22406bcab41843da0561efa95c5",
+    "lab2/data/processed/events.csv": "9485e5506f65288dec537f6eace7c90709575f7bfc2dfdfc2afef7a12e29ce68",
+    "lab2/data/processed/ohlcv_features.csv": "ba5626afc04ab5d3d8e70342416d7dcd0f3a29bc05c792793ab35df7eb1c3216",
+    "lab2/artifacts/tables/model_manifest.json": "899a52c64f07e9278601229313be54fc5d37526490dca6be0ac2736cb091179b",
+    "lab2/artifacts/models/FinBERT_features.npz": "05f72d5953b3cf8deace29273c3154f76e30566bfc9012a86b901643657ce2b6",
+    "lab2/artifacts/models/FinBERT_features.json": "7b9e0a2ee82a89b2e74fec6e2eb4d98fb40d4abdd04fc724c6a5e0d621d3de25",
+    "lab2/artifacts/models/ViT_features.npz": "05e7a3c7a0cdf4a904b670fa536b5a2626d0bb56a9d38be29563a54119059c99",
+    "lab2/artifacts/models/ViT_features.json": "d659a8697285002d857810ce430521fccaeba9ebdd2d675a87706327fc062457",
+    "lab2/artifacts/models/Early_All_head_selection.json": "053552b6fad2841b3ca5cea28d234c47b7d1395186d11d495dca89ebbc73e619",
+    "lab3/data/raw/time_series/AAPL.json": "ae61737d63d200306847ceb896bb28b0caaf09e8fbedb159cfe2ed8f816aa812",
+    "lab3/data/raw/time_series/MSFT.json": "fcce809b16bd274147cba0a05b6eab6729f42b9e3ded328b7dd16642d351873a",
+    "lab3/data/raw/time_series/JPM.json": "7b8cec75dfb224a8b1074661593fac5f29671d7e3862afe480bf0affbe84f8bc",
+    "lab3/data/raw/time_series/BAC.json": "56df8d679f0ba389a053f2a5b0820c3a0caf6e29072e597a74c7baccd3782676",
+    "lab3/data/raw/time_series/JNJ.json": "ad715eeda8bf133c0cf1ec10cc4ff31a2dc5a5b7e5bb888367c426e10c7d7494",
+    "lab3/data/raw/time_series/PFE.json": "2b794741fbb7fc2e9c709bdf1762d8645d6a3d29b3e3926f760bec3ce60c4d52",
+    "lab3/data/raw/time_series/XOM.json": "1a512c98cad3df75099d384e8e116d4dfbaebba7e1813fc743eedc68eb91dd1f",
+    "lab3/data/raw/time_series/CVX.json": "ab3d8e257402c16858578aff6d1343f6256887022144a956e4b0a727f5d69755"
+  },
+  "climate": {
+    "raw": 1320,
+    "n_clean": 1292,
+    "matched_id_nfkc_text_label": 1292,
+    "unique_normalized": 1292,
+    "semantic_pairs_at_0.97": 29,
+    "contradictory_components_removed": 1,
+    "max_cross_split_cosine": 0.9673160314559937,
+    "embedding_check": "Косинусы вычислены из сохраненных нормированных векторов MiniLM, без повторного запуска энкодера.",
+    "fewshot_train_ids": 5,
+    "test_compare_n": 45,
+    "test_holdout_n": 149,
+    "overlap_compare_holdout_n": 0,
+    "class_order": [
+      "risk",
+      "neutral",
+      "opportunity"
+    ],
+    "class_counts": {
+      "test": [
+        65,
+        85,
+        44
+      ],
+      "train": [
+        301,
+        395,
+        208
+      ],
+      "validation": [
+        65,
+        84,
+        45
+      ]
+    }
+  },
+  "agilent": {
+    "n": 165,
+    "ticker": [
+      "A"
+    ],
+    "unique_sessions": 165,
+    "unique_urls": 165,
+    "unique_normalized_headlines": 165,
+    "raw_prices_n": 6066,
+    "min_date": "1999-11-18",
+    "max_date": "2023-12-28",
+    "precision": {
+      "day": 164,
+      "second": 1
+    },
+    "exclusion_log": {
+      "same_target_session_keep_earliest": 186,
+      "duplicate_exact_headline": 28
+    },
+    "direct_mentions_by_split": {
+      "holdout": 20,
+      "test": 9,
+      "train": 31,
+      "validation": 5
+    },
+    "nyse_completed_windows_20": 165,
+    "matched_first_eligible_session_and_label": 165,
+    "label_crossings_between_splits": 0,
+    "class_order": [
+      "Down",
+      "Flat",
+      "Up"
+    ],
+    "class_counts": {
+      "holdout": [
+        14,
+        13,
+        13
+      ],
+      "test": [
+        5,
+        6,
+        8
+      ],
+      "train": [
+        32,
+        24,
+        31
+      ],
+      "validation": [
+        10,
+        6,
+        3
+      ]
+    },
+    "simple_open_close_return": {
+      "mean": 0.00038857619378241526,
+      "median": -0.0007345126494815,
+      "std": 0.01513853302814513,
+      "min": -0.0451882120428662,
+      "max": 0.0502604259453989
+    },
+    "recomputed_numeric_features": 1650,
+    "max_abs_feature_error": 7.105427357601002e-15,
+    "exact_224x224_rgb_matches_from_prior_20_bars": 165,
+    "matched_data_fingerprint": "2269ac8919a54459e930cff6d177c386439b016f74c10e775fba1231363db0c5",
+    "checked_vlm_prompt_image_and_configuration_hashes": 190,
+    "transformers_version_matching_fingerprint": "4.57.6"
+  },
+  "portfolio": {
+    "snapshots": {
+      "AAPL": {
+        "file": "lab3/data/raw/time_series/AAPL.json",
+        "sha256": "ae61737d63d200306847ceb896bb28b0caaf09e8fbedb159cfe2ed8f816aa812",
+        "bars": 4843,
+        "currency": "USD",
+        "timezone": "America/New_York",
+        "dividends": 54,
+        "splits": 2
+      },
+      "MSFT": {
+        "file": "lab3/data/raw/time_series/MSFT.json",
+        "sha256": "fcce809b16bd274147cba0a05b6eab6729f42b9e3ded328b7dd16642d351873a",
+        "bars": 4843,
+        "currency": "USD",
+        "timezone": "America/New_York",
+        "dividends": 77,
+        "splits": 0
+      },
+      "JPM": {
+        "file": "lab3/data/raw/time_series/JPM.json",
+        "sha256": "7b8cec75dfb224a8b1074661593fac5f29671d7e3862afe480bf0affbe84f8bc",
+        "bars": 4843,
+        "currency": "USD",
+        "timezone": "America/New_York",
+        "dividends": 77,
+        "splits": 0
+      },
+      "BAC": {
+        "file": "lab3/data/raw/time_series/BAC.json",
+        "sha256": "56df8d679f0ba389a053f2a5b0820c3a0caf6e29072e597a74c7baccd3782676",
+        "bars": 4843,
+        "currency": "USD",
+        "timezone": "America/New_York",
+        "dividends": 77,
+        "splits": 0
+      },
+      "JNJ": {
+        "file": "lab3/data/raw/time_series/JNJ.json",
+        "sha256": "ad715eeda8bf133c0cf1ec10cc4ff31a2dc5a5b7e5bb888367c426e10c7d7494",
+        "bars": 4843,
+        "currency": "USD",
+        "timezone": "America/New_York",
+        "dividends": 77,
+        "splits": 0
+      },
+      "PFE": {
+        "file": "lab3/data/raw/time_series/PFE.json",
+        "sha256": "2b794741fbb7fc2e9c709bdf1762d8645d6a3d29b3e3926f760bec3ce60c4d52",
+        "bars": 4843,
+        "currency": "USD",
+        "timezone": "America/New_York",
+        "dividends": 77,
+        "splits": 1
+      },
+      "XOM": {
+        "file": "lab3/data/raw/time_series/XOM.json",
+        "sha256": "1a512c98cad3df75099d384e8e116d4dfbaebba7e1813fc743eedc68eb91dd1f",
+        "bars": 4843,
+        "currency": "USD",
+        "timezone": "America/New_York",
+        "dividends": 77,
+        "splits": 0
+      },
+      "CVX": {
+        "file": "lab3/data/raw/time_series/CVX.json",
+        "sha256": "ab3d8e257402c16858578aff6d1343f6256887022144a956e4b0a727f5d69755",
+        "bars": 4843,
+        "currency": "USD",
+        "timezone": "America/New_York",
+        "dividends": 77,
+        "splits": 0
+      }
+    },
+    "split": {
+      "train": {
+        "start": "2007-01-03",
+        "end": "2018-11-20",
+        "steps_lab3_open_to_open": 2993
+      },
+      "validation": {
+        "start": "2018-11-21",
+        "end": "2021-06-11",
+        "steps_lab3_open_to_open": 641
+      },
+      "test": {
+        "start": "2021-06-14",
+        "end": "2023-12-29",
+        "steps_lab3_open_to_open": 641
+      },
+      "holdout": {
+        "start": "2024-01-02",
+        "end": "2025-12-31",
+        "steps_lab3_open_to_open": 501
+      },
+      "stress": {
+        "start": "2022-01-03",
+        "end": "2022-12-30",
+        "steps_lab3_open_to_open": 250
+      }
+    },
+    "sessions": 4843,
+    "transitions": 4776,
+    "recomputed_pairs": 38208,
+    "recomputed_indicators": 229248,
+    "max_abs_indicator_err": 9.575673587391975e-16,
+    "max_abs_next_open_return_err": 4.440892098500626e-16,
+    "max_abs_train_scale_err": 4.163336342344337e-17,
+    "max_abs_train_mean_err": 2.6020852139652106e-17,
+    "max_abs_scaled_err_float32": 0.0,
+    "stress_part_of_test": true
+  },
+  "lab4": {
+    "verified_run_manifest_hashes": 37,
+    "crosschecked_splits": "lab4/evidence/splits.json",
+    "main": {
+      "completed": 40,
+      "prediction_rows": 15520,
+      "matched_ids_splits_targets": true,
+      "paired_order_and_initial_weights": true
+    },
+    "transfer": {
+      "completed": 10,
+      "prediction_rows": 780,
+      "matched_ids_splits_targets": true,
+      "paired_order_and_initial_weights": true
+    }
+  },
+  "limitations": [
+    "Историческое время публикации новостей и момент доступности пересмотренных котировок извне не подтверждены.",
+    "У ClimateSentiment отсутствуют идентификаторы эмитента и даты.",
+    "Тикер Agilent не входит в набор ЛР3, доходность единой системы не оценивалась."
+  ]
+}

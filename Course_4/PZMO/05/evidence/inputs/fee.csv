@@ -1,0 +1,4 @@
+algorithm,variant,n_seeds,mean_return_fee000,mean_return_fee010,std_return_fee000,std_return_fee010,mean_profit_effect_pp,ratio_of_mean_profits,positive_zero_fee_seeds,mean_sharpe_fee010,h1_status,inference_scope
+MAT,no_turnover,5,0.2363980192660336,0.1909381515920683,0.0847352870771141,0.0900511166797471,4.54598676739653,0.1923022359286625,5,0.5881428035891092,daily_proxy_not_supported,daily simulation; not HFT
+EqualWeighted,full,5,0.2891965922360988,0.2799085017492095,0.0,0.0,0.9288090486889278,0.0321168739059916,5,0.6536561003303251,control_only,daily simulation; not HFT
+BuyAndHold,full,5,0.269467874824266,0.2681996751491344,0.0,0.0,0.1268199675131587,0.0047063111918578,5,0.6343560665975914,control_only,daily simulation; not HFT

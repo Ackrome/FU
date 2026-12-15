@@ -1,0 +1,3 @@
+entry_date,exit_date,proposal_violation,proposal_excess,violation,drift_violation,turnover,cost,nav,stop_trigger,stopped_tail,maximum_drifted_asset_weight,maximum_executed_asset_weight,maximum_end_asset_weight,algorithm,seed,split,variant,decision
+2021-06-14,2021-06-15,0,0.0,0,0,0.999000999001,0.000999000999001,0.9975350177999028,False,False,0.18831808806403827,0.1875,0.1883180880640382,MAT,42,test,full,Принято в симуляции. Максимум 18.75% при лимите 25%.
+2022-06-17,2022-06-21,1,0.0499999999999999,0,0,0.511752677055003,0.000511752677055,1.0431991833250316,False,False,0.24281701751934975,0.25,0.2428170175193497,MAT,2024,test,full,Скорректировано. Избыток 5.00% переведен в деньги. Максимум 25.00%.

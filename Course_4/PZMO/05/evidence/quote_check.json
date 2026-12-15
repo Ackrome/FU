@@ -1,0 +1,17 @@
+{
+  "id": "climate-test-176",
+  "source": "lab1/data/processed/test_compare.jsonl",
+  "input_sha256": "1ae08a8446fe495ba7b2c96c917ecc486b1f2be850f012ad6b947ca7b7467cf1",
+  "text_sha256": "dade5a2be1535d542b1abcd08165f45951711e303e640ae13356827900af2edc",
+  "exact_excerpt": "economic and regulatory uncertainty",
+  "python_slice": [
+    401,
+    436
+  ],
+  "label": "risk",
+  "manual_event": "Неопределенность регулирования",
+  "dataset": "ClimateSentiment",
+  "credit": "J. Bingler, M. Kraus, M. Leippold, N. Webersinke",
+  "url": "https://huggingface.co/datasets/climatebert/climate_sentiment",
+  "license": "CC BY-NC-SA 4.0"
+}

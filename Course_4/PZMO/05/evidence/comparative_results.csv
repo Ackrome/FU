@@ -1,0 +1,219 @@
+lab,task,model,baseline,dataset,split,n,seeds,metric,value,low95,high95,interval,artifact
+1,Климат,ProsusAI/finbert encoder,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.6706192358366271,,,без интервала,inputs/climate.csv
+1,Климат,Qwen/Qwen2.5-3B-Instruct 0shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.4629629629629629,,,без интервала,inputs/climate.csv
+1,Климат,Qwen/Qwen2.5-3B-Instruct 5shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.7197722482275327,,,без интервала,inputs/climate.csv
+1,Климат,Qwen/Qwen2.5-7B-Instruct 0shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.7691549642769155,,,без интервала,inputs/climate.csv
+1,Климат,Qwen/Qwen2.5-7B-Instruct 5shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.7414473684210527,,,без интервала,inputs/climate.csv
+1,Климат,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B 0shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.4198014629049111,,,без интервала,inputs/climate.csv
+1,Климат,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B 5shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.5430778371954842,,,без интервала,inputs/climate.csv
+1,Климат,google/gemma-2-2b-it 0shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.5205128205128206,,,без интервала,inputs/climate.csv
+1,Климат,google/gemma-2-2b-it 5shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.7174242424242424,,,без интервала,inputs/climate.csv
+1,Климат,meta-llama/Llama-3.2-3B-Instruct 0shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.4223602484472049,,,без интервала,inputs/climate.csv
+1,Климат,meta-llama/Llama-3.2-3B-Instruct 5shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.7185314685314687,,,без интервала,inputs/climate.csv
+1,Климат,microsoft/Phi-3.5-mini-instruct 0shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.2741702741702742,,,без интервала,inputs/climate.csv
+1,Климат,microsoft/Phi-3.5-mini-instruct 5shot,FinBERT,ClimateSentiment,test_compare,45,1,Macro-F1,0.5691642196331028,,,без интервала,inputs/climate.csv
+1,Климат,Qwen 7B 5-shot,FinBERT,ClimateSentiment,test_compare,45,1,Δ Macro-F1,0.07082813258442566,-0.1054236579550424,0.2530651661185544,10000 парных выборок,inputs/climate.csv
+1,Климат,Qwen/Qwen2.5-7B-Instruct 5shot,без пары,ClimateSentiment,test_holdout,149,1,Macro-F1,0.6353563647681294,0.5541395436901776,0.7089826434868682,2000 повторов по объектам,inputs/climate.csv
+2,Направление,Early_All,"max(FinBERT, LightGBM, ViT)",Agilent,holdout,40,1,Macro-F1,0.2327380952380952,,,без интервала,inputs/news.csv
+2,Направление,Early_Text_Image,"max(FinBERT, LightGBM, ViT)",Agilent,holdout,40,1,Macro-F1,0.2558027437893956,,,без интервала,inputs/news.csv
+2,Направление,Early_Text_Numeric,"max(FinBERT, LightGBM, ViT)",Agilent,holdout,40,1,Macro-F1,0.3147611379495437,,,без интервала,inputs/news.csv
+2,Направление,FinBERT,"max(FinBERT, LightGBM, ViT)",Agilent,holdout,40,1,Macro-F1,0.3574735449735449,,,без интервала,inputs/news.csv
+2,Направление,Late_Equal,"max(FinBERT, LightGBM, ViT)",Agilent,holdout,40,1,Macro-F1,0.2444444444444444,,,без интервала,inputs/news.csv
+2,Направление,LightGBM,"max(FinBERT, LightGBM, ViT)",Agilent,holdout,40,1,Macro-F1,0.2455908289241622,,,без интервала,inputs/news.csv
+2,Направление,TrainPrior,"max(FinBERT, LightGBM, ViT)",Agilent,holdout,40,1,Macro-F1,0.1728395061728395,,,без интервала,inputs/news.csv
+2,Направление,ViT,"max(FinBERT, LightGBM, ViT)",Agilent,holdout,40,1,Macro-F1,0.1923188405797101,,,без интервала,inputs/news.csv
+2,Направление,Early_All,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.3481481481481481,,,без интервала,inputs/news.csv
+2,Направление,Early_All__no_image,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.1388888888888889,,,без интервала,inputs/news.csv
+2,Направление,Early_All__no_text,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.3814333814333814,,,без интервала,inputs/news.csv
+2,Направление,Early_All__permute_image,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.1525054466230936,,,без интервала,inputs/news.csv
+2,Направление,Early_All__permute_numeric,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.3481481481481481,,,без интервала,inputs/news.csv
+2,Направление,Early_Text_Image,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.2810916179337232,,,без интервала,inputs/news.csv
+2,Направление,Early_Text_Numeric,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.1558441558441558,,,без интервала,inputs/news.csv
+2,Направление,FinBERT,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.1558441558441558,,,без интервала,inputs/news.csv
+2,Направление,Late_Equal,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.2055555555555555,,,без интервала,inputs/news.csv
+2,Направление,Late_Equal__no_image,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.2401656314699793,,,без интервала,inputs/news.csv
+2,Направление,Late_Equal__no_text,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.2181818181818181,,,без интервала,inputs/news.csv
+2,Направление,Late_Equal__permute_image,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.1851851851851852,,,без интервала,inputs/news.csv
+2,Направление,Late_Equal__permute_numeric,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.1843137254901961,,,без интервала,inputs/news.csv
+2,Направление,LightGBM,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.2841354723707665,,,без интервала,inputs/news.csv
+2,Направление,MiniCPM_V_2_6,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.0,,,без интервала,inputs/news.csv
+2,Направление,PaliGemma2_3B_PT,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.0,,,без интервала,inputs/news.csv
+2,Направление,Phi3_5_vision,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.1428571428571428,,,без интервала,inputs/news.csv
+2,Направление,Qwen2_5_VL_3B,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.0,,,без интервала,inputs/news.csv
+2,Направление,Qwen2_5_VL_7B,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.0,,,без интервала,inputs/news.csv
+2,Направление,TrainPrior,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.1388888888888889,,,без интервала,inputs/news.csv
+2,Направление,ViT,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Macro-F1,0.324074074074074,,,без интервала,inputs/news.csv
+2,Направление,Early_All,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Δ Macro-F1,0.02407407407407408,-0.13997607655502387,0.1219020562770562,1000 × 3 события,inputs/news.csv
+2,Направление,Early_Text_Image,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Δ Macro-F1,-0.0429824561403508,-0.2861485042735042,0.1117144293614881,1000 × 3 события,inputs/news_bootstrap.csv
+2,Направление,Early_Text_Numeric,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Δ Macro-F1,-0.1682299182299182,-0.3259523809523809,-0.0540661517132105,1000 × 3 события,inputs/news_bootstrap.csv
+2,Направление,Late_Equal,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Δ Macro-F1,-0.1185185185185185,-0.2769131263616557,-0.0299310776942357,1000 × 3 события,inputs/news_bootstrap.csv
+2,Направление,MiniCPM_V_2_6,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Δ Macro-F1,-0.324074074074074,-0.473903743315508,-0.2009558823529412,1000 × 3 события,inputs/news_bootstrap.csv
+2,Направление,PaliGemma2_3B_PT,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Δ Macro-F1,-0.324074074074074,-0.473903743315508,-0.2009558823529412,1000 × 3 события,inputs/news_bootstrap.csv
+2,Направление,Phi3_5_vision,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Δ Macro-F1,-0.1812169312169312,-0.3687038614979792,-0.0366269841269841,1000 × 3 события,inputs/news_bootstrap.csv
+2,Направление,Qwen2_5_VL_3B,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Δ Macro-F1,-0.324074074074074,-0.473903743315508,-0.2009558823529412,1000 × 3 события,inputs/news_bootstrap.csv
+2,Направление,Qwen2_5_VL_7B,"max(FinBERT, LightGBM, ViT)",Agilent,test,19,1,Δ Macro-F1,-0.324074074074074,-0.473903743315508,-0.2009558823529412,1000 × 3 события,inputs/news_bootstrap.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,holdout,501,1,annual_turnover,0.5024915204555929,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,holdout,501,1,annual_turnover,2.667115038780917,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,holdout,501,5,annual_turnover,9.973621312269307,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,holdout,501,5,annual_turnover,9.97650402081725,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,holdout,501,5,annual_turnover,7.979332772156061,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,holdout,501,5,annual_turnover,14.139807701014728,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,holdout,501,5,annual_turnover,64.55913185793526,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,holdout,501,1,cvar_95,0.0224796487482575,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,holdout,501,1,cvar_95,0.0218412945511184,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,holdout,501,5,cvar_95,0.01847298066210876,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,holdout,501,5,cvar_95,0.023393501475628842,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,holdout,501,5,cvar_95,0.02021294568428662,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,holdout,501,5,cvar_95,0.01806004730808232,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,holdout,501,5,cvar_95,0.01825404469490924,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,holdout,501,1,max_drawdown,0.18981644839143,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,holdout,501,1,max_drawdown,0.1818621893606705,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,holdout,501,5,max_drawdown,0.160618358883657,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,holdout,501,5,max_drawdown,0.19536169053806746,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,holdout,501,5,max_drawdown,0.1662957058850577,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,holdout,501,5,max_drawdown,0.15867348059660996,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,holdout,501,5,max_drawdown,0.15048260296439783,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,holdout,501,1,sharpe,1.199668048884457,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,holdout,501,1,sharpe,1.2416960269067616,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,holdout,501,5,sharpe,1.151819603045463,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,holdout,501,5,sharpe,1.0169606319422964,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,holdout,501,5,sharpe,1.134690731032443,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,holdout,501,5,sharpe,0.9448277103420933,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,holdout,501,5,sharpe,0.805854750349902,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,holdout,501,1,total_return,0.4139449464790787,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,holdout,501,1,total_return,0.42511797788408784,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,holdout,501,5,total_return,0.3205352634966,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,holdout,501,5,total_return,0.35080596463154723,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,holdout,501,5,total_return,0.34780326922821303,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,holdout,501,5,total_return,0.2502495634786916,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,holdout,501,5,total_return,0.20823107212341738,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT,1/N,8 акций,holdout,501,5,Δ Sharpe,-0.08987642386130168,-0.3035752502073127,0.14295652190424213,1000 × 20 дней и seed,inputs/risk.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,stress,250,1,annual_turnover,1.006993006993008,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,stress,250,1,annual_turnover,3.7446486466059605,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,stress,250,5,annual_turnover,15.232715414881545,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,stress,250,5,annual_turnover,13.296928261576454,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,stress,250,5,annual_turnover,10.980690022686924,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,stress,250,5,annual_turnover,17.00935061668222,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,stress,250,5,annual_turnover,66.97372702107768,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,stress,250,1,cvar_95,0.0291089796913039,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,stress,250,1,cvar_95,0.0297043170422051,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,stress,250,5,cvar_95,0.02437735613766768,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,stress,250,5,cvar_95,0.03066027106259852,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,stress,250,5,cvar_95,0.02622181768912386,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,stress,250,5,cvar_95,0.023372855842817963,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,stress,250,5,cvar_95,0.02473308439105206,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,stress,250,1,max_drawdown,0.1403556749150132,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,stress,250,1,max_drawdown,0.1603373811034706,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,stress,250,5,max_drawdown,0.14264350598689396,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,stress,250,5,max_drawdown,0.18261035970380843,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,stress,250,5,max_drawdown,0.14541431713361339,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,stress,250,5,max_drawdown,0.1304172547242599,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,stress,250,5,max_drawdown,0.1435689144135277,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,stress,250,1,sharpe,0.3580652714714779,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,stress,250,1,sharpe,0.1740486975694782,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,stress,250,5,sharpe,0.09011541961131043,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,stress,250,5,sharpe,0.017893286181649478,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,stress,250,5,sharpe,0.14156801319057302,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,stress,250,5,sharpe,0.12601810442310185,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,stress,250,5,sharpe,0.12633140945774907,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,stress,250,1,total_return,0.05413646456008849,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,stress,250,1,total_return,0.0145264866779222,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,stress,250,5,total_return,-0.0080625184862441,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,stress,250,5,total_return,-0.019684527829113157,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,stress,250,5,total_return,0.011008918659295722,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,stress,250,5,total_return,0.002318952021080722,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,stress,250,5,total_return,0.0027368612971050803,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,test,641,1,annual_turnover,0.392742982446571,,,без интервала,inputs/portfolio.csv
+3,Портфель,COMA full,1/N,8 акций,test,641,5,annual_turnover,62.48523887274814,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,test,641,1,annual_turnover,2.8424102752435108,,,без интервала,inputs/portfolio.csv
+3,Портфель,HAPPO full,1/N,8 акций,test,641,5,annual_turnover,53.188197507886954,,,без интервала,inputs/portfolio.csv
+3,Портфель,IPPO full,1/N,8 акций,test,641,5,annual_turnover,51.69900083496701,,,без интервала,inputs/portfolio.csv
+3,Портфель,MADDPG full,1/N,8 акций,test,641,5,annual_turnover,34.27727107412764,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAPPO full,1/N,8 акций,test,641,5,annual_turnover,51.45354935765628,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,test,641,5,annual_turnover,12.103154234516618,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,test,641,5,annual_turnover,11.838320664350466,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,test,641,5,annual_turnover,9.64411562871084,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,test,641,5,annual_turnover,14.3320828183038,,,без интервала,inputs/portfolio.csv
+3,Портфель,QMIX full,1/N,8 акций,test,641,5,annual_turnover,86.6804398872467,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,test,641,5,annual_turnover,63.93979751925913,,,без интервала,inputs/portfolio.csv
+3,Портфель,VDN full,1/N,8 акций,test,641,5,annual_turnover,76.36980867547888,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,test,641,1,cvar_95,0.0249387370704486,,,без интервала,inputs/portfolio.csv
+3,Портфель,COMA full,1/N,8 акций,test,641,5,cvar_95,0.022804100008961662,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,test,641,1,cvar_95,0.0244346226888937,,,без интервала,inputs/portfolio.csv
+3,Портфель,HAPPO full,1/N,8 акций,test,641,5,cvar_95,0.018941659649096,,,без интервала,inputs/portfolio.csv
+3,Портфель,IPPO full,1/N,8 акций,test,641,5,cvar_95,0.01870872804995778,,,без интервала,inputs/portfolio.csv
+3,Портфель,MADDPG full,1/N,8 акций,test,641,5,cvar_95,0.02096666058069962,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAPPO full,1/N,8 акций,test,641,5,cvar_95,0.020523497537857503,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,test,641,5,cvar_95,0.020173494887294422,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,test,641,5,cvar_95,0.025536962313546463,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,test,641,5,cvar_95,0.0219178579363278,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,test,641,5,cvar_95,0.01897778449692594,,,без интервала,inputs/portfolio.csv
+3,Портфель,QMIX full,1/N,8 акций,test,641,5,cvar_95,0.02170932465118498,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,test,641,5,cvar_95,0.020941694034205323,,,без интервала,inputs/portfolio.csv
+3,Портфель,VDN full,1/N,8 акций,test,641,5,cvar_95,0.0189104877115093,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,test,641,1,max_drawdown,0.1439427006965504,,,без интервала,inputs/portfolio.csv
+3,Портфель,COMA full,1/N,8 акций,test,641,5,max_drawdown,0.1660450524277909,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,test,641,1,max_drawdown,0.1603373811034713,,,без интервала,inputs/portfolio.csv
+3,Портфель,HAPPO full,1/N,8 акций,test,641,5,max_drawdown,0.1341369645609664,,,без интервала,inputs/portfolio.csv
+3,Портфель,IPPO full,1/N,8 акций,test,641,5,max_drawdown,0.1314448103578667,,,без интервала,inputs/portfolio.csv
+3,Портфель,MADDPG full,1/N,8 акций,test,641,5,max_drawdown,0.16619122765419775,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAPPO full,1/N,8 акций,test,641,5,max_drawdown,0.14808558127197993,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,test,641,5,max_drawdown,0.14264350598689435,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,test,641,5,max_drawdown,0.18306019786262664,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,test,641,5,max_drawdown,0.15232328916886262,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,test,641,5,max_drawdown,0.13333318173283776,,,без интервала,inputs/portfolio.csv
+3,Портфель,QMIX full,1/N,8 акций,test,641,5,max_drawdown,0.19032267751251974,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,test,641,5,max_drawdown,0.15249117243300037,,,без интервала,inputs/portfolio.csv
+3,Портфель,VDN full,1/N,8 акций,test,641,5,max_drawdown,0.1487586618052333,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,test,641,1,sharpe,0.6343560665975937,,,без интервала,inputs/portfolio.csv
+3,Портфель,COMA full,1/N,8 акций,test,641,5,sharpe,0.2744274428293588,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,test,641,1,sharpe,0.6536561003303255,,,без интервала,inputs/portfolio.csv
+3,Портфель,HAPPO full,1/N,8 акций,test,641,5,sharpe,0.4169640441085972,,,без интервала,inputs/portfolio.csv
+3,Портфель,IPPO full,1/N,8 акций,test,641,5,sharpe,0.4986062725282153,,,без интервала,inputs/portfolio.csv
+3,Портфель,MADDPG full,1/N,8 акций,test,641,5,sharpe,0.31404277608585074,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAPPO full,1/N,8 акций,test,641,5,sharpe,0.271231812455505,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,test,641,5,sharpe,0.5919026267601024,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,test,641,5,sharpe,0.5139479059049423,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,test,641,5,sharpe,0.5974384983632044,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,test,641,5,sharpe,0.5881428035891145,,,без интервала,inputs/portfolio.csv
+3,Портфель,QMIX full,1/N,8 акций,test,641,5,sharpe,0.17549933884885613,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,test,641,5,sharpe,0.312363154615143,,,без интервала,inputs/portfolio.csv
+3,Портфель,VDN full,1/N,8 акций,test,641,5,sharpe,0.2936106198135241,,,без интервала,inputs/portfolio.csv
+3,Портфель,BuyAndHold full,1/N,8 акций,test,641,1,total_return,0.2681996751491162,,,без интервала,inputs/portfolio.csv
+3,Портфель,COMA full,1/N,8 акций,test,641,5,total_return,0.08009514481406133,,,без интервала,inputs/portfolio.csv
+3,Портфель,EqualWeighted full,1/N,8 акций,test,641,1,total_return,0.2799085017491911,,,без интервала,inputs/portfolio.csv
+3,Портфель,HAPPO full,1/N,8 акций,test,641,5,total_return,0.12870432096250023,,,без интервала,inputs/portfolio.csv
+3,Портфель,IPPO full,1/N,8 акций,test,641,5,total_return,0.15490569231838547,,,без интервала,inputs/portfolio.csv
+3,Портфель,MADDPG full,1/N,8 акций,test,641,5,total_return,0.10238302752975499,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAPPO full,1/N,8 акций,test,641,5,total_return,0.0724279572713545,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT full,1/N,8 акций,test,641,5,total_return,0.1931378259781017,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_coordinator,1/N,8 акций,test,641,5,total_return,0.21027460962210182,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_messages,1/N,8 акций,test,641,5,total_return,0.22904103196117215,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT no_turnover,1/N,8 акций,test,641,5,total_return,0.19093815159205005,,,без интервала,inputs/portfolio.csv
+3,Портфель,QMIX full,1/N,8 акций,test,641,5,total_return,0.04088780906280518,,,без интервала,inputs/portfolio.csv
+3,Портфель,SinglePPO full,1/N,8 акций,test,641,5,total_return,0.0835529234513519,,,без интервала,inputs/portfolio.csv
+3,Портфель,VDN full,1/N,8 акций,test,641,5,total_return,0.08028915968586446,,,без интервала,inputs/portfolio.csv
+3,Портфель,MAT,1/N,8 акций,test,641,5,Δ Sharpe,-0.06175347357022409,-0.24852832050304127,0.1219307400802537,1000 × 20 дней и seed,inputs/risk.csv
+4,Голова FinBERT,adagrad,SGD,ClimateSentiment,test,194,5,Macro-F1,0.7873206206088337,0.7753695213786791,0.7992717198389883,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,adam,SGD,ClimateSentiment,test,194,5,Macro-F1,0.7885021097543057,0.7719820189118426,0.8050222005967688,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,adamw,SGD,ClimateSentiment,test,194,5,Macro-F1,0.7885112429053583,0.7720121821195108,0.8050103036912059,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,momentum,SGD,ClimateSentiment,test,194,5,Macro-F1,0.7815197028961022,0.772662253002393,0.7903771527898114,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,nesterov,SGD,ClimateSentiment,test,194,5,Macro-F1,0.7596129946300806,0.7296638519322501,0.789562137327911,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,radam,SGD,ClimateSentiment,test,194,5,Macro-F1,0.7855346477777203,0.7765217112247417,0.7945475843306989,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,rmsprop,SGD,ClimateSentiment,test,194,5,Macro-F1,0.7905489755144409,0.7852882647439782,0.7958096862849037,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,sgd,SGD,ClimateSentiment,test,194,5,Macro-F1,0.7748944107751358,0.765000951748598,0.7847878698016736,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,adagrad,SGD,ClimateSentiment,validation,194,5,Macro-F1,0.7905225252483372,0.7820620870173687,0.7989829634793058,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,adam,SGD,ClimateSentiment,validation,194,5,Macro-F1,0.8046937011773692,0.7894460664396281,0.8199413359151102,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,adamw,SGD,ClimateSentiment,validation,194,5,Macro-F1,0.8011317435499506,0.7837228948273858,0.8185405922725155,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,momentum,SGD,ClimateSentiment,validation,194,5,Macro-F1,0.7937936786428483,0.7832965887064907,0.804290768579206,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,nesterov,SGD,ClimateSentiment,validation,194,5,Macro-F1,0.7799685632935107,0.7581024351540373,0.8018346914329841,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,radam,SGD,ClimateSentiment,validation,194,5,Macro-F1,0.7994565386640748,0.7910009285378331,0.8079121487903166,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,rmsprop,SGD,ClimateSentiment,validation,194,5,Macro-F1,0.7883396072027826,0.7726618507588824,0.8040173636466829,Стьюдент по 5 запускам,inputs/main.csv
+4,Голова FinBERT,sgd,SGD,ClimateSentiment,validation,194,5,Macro-F1,0.7770607954338408,0.7442091336642753,0.8099124572034062,Стьюдент по 5 запускам,inputs/main.csv
+4,Перенос,Adam,SGD,Agilent,holdout,40,5,Macro-F1,0.21445751566441223,,,без интервала,inputs/transfer.csv
+4,Перенос,SGD,SGD,Agilent,holdout,40,5,Macro-F1,0.22614533483189478,,,без интервала,inputs/transfer.csv
+4,Перенос,Adam,SGD,Agilent,test,19,5,Macro-F1,0.3200029187645287,,,без интервала,inputs/transfer.csv
+4,Перенос,SGD,SGD,Agilent,test,19,5,Macro-F1,0.3583877995642702,,,без интервала,inputs/transfer.csv
+4,Перенос,Adam,SGD,Agilent,test,19,5,Δ Macro-F1,-0.038384880799741505,-0.11039497825875529,0.028992477293947733,1200 × 3 события,inputs/transfer.csv
+4,Перенос,Adam,SGD,Agilent,validation,19,5,Macro-F1,0.31551415904357083,,,без интервала,inputs/transfer.csv
+4,Перенос,SGD,SGD,Agilent,validation,19,5,Macro-F1,0.23614931565395958,,,без интервала,inputs/transfer.csv

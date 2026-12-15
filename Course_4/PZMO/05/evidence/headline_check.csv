@@ -1,0 +1,5 @@
+split,explicit_agilent_in_headline,sum,size,mean
+holdout,False,4,20,0.2
+holdout,True,6,20,0.3
+test,False,4,10,0.4
+test,True,3,9,0.3333333333333333

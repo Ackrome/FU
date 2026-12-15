@@ -1,0 +1,6 @@
+# Preserve byte-for-byte checksums of the inputs and the submission on checkout.
+* -text
+*.pdf binary
+*.pptx binary
+*.zip binary
+*.png binary

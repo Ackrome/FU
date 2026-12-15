@@ -1,0 +1,25 @@
+id,model,target,predicted
+climate-test-19,Qwen 7B,neutral,risk
+climate-train-199,Qwen 7B,neutral,risk
+climate-train-384,Qwen 7B,opportunity,risk
+climate-train-436,Qwen 7B,opportunity,risk
+climate-train-482,Qwen 7B,neutral,risk
+climate-train-484,Qwen 7B,neutral,opportunity
+climate-train-643,Qwen 7B,neutral,opportunity
+climate-train-719,Qwen 7B,neutral,risk
+climate-train-819,Qwen 7B,risk,neutral
+climate-train-905,Qwen 7B,neutral,risk
+climate-train-949,Qwen 7B,neutral,risk
+climate-train-981,Qwen 7B,neutral,risk
+7463e21694fbef4d,Early_All,Up,Down
+ca7b1fc133af88b7,Early_All,Up,Down
+db78030bb66271b4,Early_All,Flat,Down
+ec67a429ac847d91,Early_All,Up,Down
+0a519a88c280efcf,Early_All,Flat,Down
+8f074bd72aa32547,Early_All,Down,Flat
+0df009cd3124490c,Early_All,Up,Flat
+16daeedd9c71308c,Early_All,Flat,Up
+1beab5ff884c1662,Early_All,Up,Down
+645464d0ce42f713,Early_All,Flat,Down
+1d2d944edc7bd28d,Early_All,Up,Down
+253f96538e0c62fe,Early_All,Up,Down

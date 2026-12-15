@@ -1,0 +1,15 @@
+{
+  "file": "REPORT_LAB5.pdf",
+  "pages": 21,
+  "sha256": "6a7583ec3620c3f6c7361d4577ffc75972b25e0f848aa703e18e101cc0afa2b4",
+  "markdown_sha256": "119d2df7547d74c884e141745bbf8ee08e020eced760d5391275404ac45e77fa",
+  "tables": 8,
+  "table_cells": 206,
+  "figures": 3,
+  "sources": 29,
+  "contents_matches": 16,
+  "external_uris": 30,
+  "page_size": "A4",
+  "body_font": "Times New Roman",
+  "visual_check": "21/21, Poppler PNG, 1280 px"
+}

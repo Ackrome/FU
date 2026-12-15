@@ -1,0 +1,57 @@
+{
+  "python": "3.12.13",
+  "packages": {
+    "pandas": "3.0.5",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.1",
+    "ipykernel": "7.3.0"
+  },
+  "run_seconds_before_log": 2.611,
+  "inputs": 15,
+  "clock": "wall time before log, excluding kernel startup",
+  "pairs": [
+    45,
+    19,
+    641,
+    19
+  ],
+  "models_with_modes": 13,
+  "market_predictions_checked": 719,
+  "optimization_attempts": 130,
+  "optimization_success": 130,
+  "portfolio_records_test": 3205,
+  "adjustments_test": 41,
+  "violations_after_cap": 0,
+  "drift_test": 184,
+  "transfer_rows_verified": 780,
+  "main_rows_verified": 15520,
+  "comparative_rows": 218,
+  "ablations": 35,
+  "errors": 24,
+  "bootstrap": {
+    "H1": [
+      10000,
+      1,
+      515
+    ],
+    "H2": [
+      1000,
+      3,
+      42
+    ],
+    "H3": [
+      1000,
+      20,
+      20241015
+    ],
+    "H4": [
+      1200,
+      [
+        2,
+        3,
+        5
+      ],
+      "176 + block length"
+    ]
+  }
+}
